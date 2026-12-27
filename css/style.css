@@ -561,3 +561,57 @@ h1, h2, h3, h4, p { margin: 0; }
   .gallery-arrow { width: 36px; height: 36px; font-size: 16px; }
 }
 .review-item[hidden] { display: none; }
+
+/* ---------- hero v2: фото как фон, группа по центру ---------- */
+.section-hero {
+  position: relative;
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  padding: 140px 0 80px;
+  overflow: hidden;
+}
+.hero-bg { position: absolute; inset: 0; z-index: 0; opacity: .16; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
+.section-hero .container { position: relative; z-index: 1; }
+.hero-content--centered {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0;
+}
+.hero-content--centered .hero-title { margin-top: 0; margin-bottom: 30px; }
+.deco-text-wrap--plain { background: transparent; width: auto; }
+.deco-text-wrap--plain .deco-title { color: var(--burgundy); padding: 0; }
+.hero-caption--center { max-width: 100%; text-align: center; margin-top: 18px; display: block; }
+.hero-content--centered .hero-buttons { justify-content: center; }
+
+/* ---------- info: почему доверяют + документы ---------- */
+.info-layout { display: grid; grid-template-columns: 1.15fr .85fr; gap: 20px; align-items: stretch; }
+.info-main {
+  border: 1px solid var(--burg-40);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+.info-title {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--burgundy);
+}
+.info-main p { font-size: 16px; line-height: 1.45; max-width: 60ch; }
+.info-facts { display: flex; gap: 36px; padding: 10px 0; }
+.info-fact { display: flex; flex-direction: column; gap: 2px; }
+.info-photo { width: 100%; max-height: 260px; object-fit: cover; margin-top: auto; }
+.info-side { display: flex; flex-direction: column; gap: 20px; }
+@media (max-width: 991px) {
+  .info-layout { grid-template-columns: 1fr; }
+  .info-photo { max-height: none; }
+  .hero-content--centered { align-items: center; }
+}

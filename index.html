@@ -21,7 +21,7 @@
         <a class="nav-link" href="#kittens">Котята</a>
         <a class="nav-link" href="#cats">Наши кошки</a>
         <a class="nav-link" href="#gallery">Галерея</a>
-        <a class="nav-link" href="#docs">Документы</a>
+        <a class="nav-link" href="#about">Документы</a>
         <a class="nav-link" href="#reviews">Отзывы</a>
         <a class="nav-link" href="#faq">FAQ</a>
         <a class="nav-link" href="#contact">Контакты</a>
@@ -34,28 +34,25 @@
   </header>
   <main>
     <section class="section-hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/cat-1.avif" alt="">
+      </div>
       <div class="container">
-        <div class="hero-content">
-          <div class="hero-left">
-            <h1 class="hero-title">Девон-рексы питомника TippaTigra</h1>
-            <div class="deco-text-wrap">
-              <div class="deco-title">Маленькие уши, большие глаза и характер на миллион</div>
-            </div>
-            <div class="hero-buttons">
-              <a class="stroke-btn" href="#kittens">
-                <span class="text-btn">Свободные котята</span>
-                <img class="stroke-border" src="assets/svg/underline.svg" alt="">
-              </a>
-              <a class="stroke-btn" href="#contact">
-                <span class="text-btn">Забронировать</span>
-                <img class="stroke-border" src="assets/svg/underline.svg" alt="">
-              </a>
-            </div>
+        <div class="hero-content hero-content--centered">
+          <h1 class="hero-title">Девон-рексы питомника TippaTigra</h1>
+          <div class="deco-text-wrap deco-text-wrap--plain">
+            <div class="deco-title">Маленькие уши, большие глаза и характер на миллион</div>
           </div>
-          <div class="hero-right">
-            <p class="hero-caption">Питомник в Москве, помёты по всему миру</p>
-            <img class="hero-image" src="assets/img/cat-1.avif" alt="Девон-рекс питомника TippaTigra" loading="eager">
-            <p class="hero-caption mobile">Питомник в Москве, помёты по всему миру</p>
+          <p class="hero-caption hero-caption--center">Питомник в Москве, помёты по всему миру</p>
+          <div class="hero-buttons">
+            <a class="stroke-btn" href="#kittens">
+              <span class="text-btn">Свободные котята</span>
+              <img class="stroke-border" src="assets/svg/underline.svg" alt="">
+            </a>
+            <a class="stroke-btn" href="#contact">
+              <span class="text-btn">Забронировать</span>
+              <img class="stroke-border" src="assets/svg/underline.svg" alt="">
+            </a>
           </div>
         </div>
       </div>
@@ -64,23 +61,36 @@
       <div class="container">
         <div class="section-head">
           <div class="section-label">О питомнике</div>
-          <h2 class="section-title">Дом, где рождаются девон-рексы</h2>
+          <h2 class="section-title">Информация о питомнике</h2>
         </div>
-        <div class="about-grid">
-          <div class="about-text">
-            <p>Мы занимаемся девон-рексами больше десяти лет: живём вместе с кошками, растем вместе с помётами и провожаем каждого котёнка в новую семью с полным пакетом документов.</p>
+        <div class="info-layout">
+          <article class="info-main">
+            <span class="doc-kicker">Почему нам доверяют</span>
+            <h3 class="info-title">12 лет с девон-рексами</h3>
+            <p>Мы живём вместе с кошками, растём вместе с помётами и провожаем каждого котёнка в новую семью с полным пакетом документов.</p>
             <p>Все производители проходят генетические тесты, вакцинацию и регулярные осмотры у ветеринара. Котята уезжают домой не раньше 12 недель, стерилизованные и социализированные.</p>
             <p>Помогаем подобрать котёнка под ваш дом, характер и опыт — и остаёмся на связи после переезда.</p>
+            <div class="info-facts">
+              <div class="info-fact"><span class="stat-num">12</span><span class="stat-label">лет питомнику</span></div>
+              <div class="info-fact"><span class="stat-num">40+</span><span class="stat-label">помётов</span></div>
+              <div class="info-fact"><span class="stat-num">15</span><span class="stat-label">стран</span></div>
+            </div>
+            <img class="info-photo" src="assets/img/cat-2.avif" alt="Девон-рекс в питомнике" loading="lazy">
+          </article>
+          <div class="info-side">
+            <div class="docs-group">
+              <div class="docs-group-title">Документы</div>
+              <button class="doc-row" data-doc="Метрика WCF" data-doc-text="Официальный документ о происхождении котёнка: родословная до 4 колен, клуб и питомник."><span class="doc-icon">01</span><span class="doc-row-title">Метрика WCF</span><span class="doc-row-note">Происхождение, 4 колена</span></button>
+              <button class="doc-row" data-doc="Генетические тесты" data-doc-text="HCM, PKD и другие тесты родителей с результатами."><span class="doc-icon">02</span><span class="doc-row-title">Генетические тесты</span><span class="doc-row-note">HCM, PKD, результаты</span></button>
+              <button class="doc-row" data-doc="Вакцинация" data-doc-text="Прививки по возрасту, ветеринарный паспорт и чип."><span class="doc-icon">03</span><span class="doc-row-title">Вакцинация</span><span class="doc-row-note">Прививки, ветпаспорт, чип</span></button>
+              <button class="doc-row" data-doc="Договор" data-doc-text="Договор передачи котёнка и рекомендации по уходу."><span class="doc-icon">04</span><span class="doc-row-title">Договор</span><span class="doc-row-note">Передача и рекомендации</span></button>
+            </div>
+            <div class="docs-group docs-group--optional">
+              <div class="docs-group-title">Опционально</div>
+              <button class="doc-row" data-doc="Доставка" data-doc-text="Помощь с перевозкой в другой город и сопровождение."><span class="doc-icon">05</span><span class="doc-row-title">Доставка</span></button>
+              <button class="doc-row" data-doc="Консультация по уходу" data-doc-text="Ответы на вопросы после переезда, помощь с адаптацией."><span class="doc-icon">06</span><span class="doc-row-title">Уход после переезда</span></button>
+            </div>
           </div>
-          <figure class="about-card">
-            <img src="assets/img/cat-2.avif" alt="Девон-рекс в питомнике" loading="lazy">
-            <figcaption class="card-caption">Элла Шевченко, основатель питомника</figcaption>
-          </figure>
-        </div>
-        <div class="stats">
-          <div class="stat"><span class="stat-num">12</span><span class="stat-label">лет питомнику</span></div>
-          <div class="stat"><span class="stat-num">40+</span><span class="stat-label">помётов</span></div>
-          <div class="stat"><span class="stat-num">15</span><span class="stat-label">стран, куда уехали котята</span></div>
         </div>
       </div>
     </section>
@@ -156,40 +166,6 @@
           <figure class="gallery-item"><img src="assets/img/cat-6.avif" alt="" loading="lazy"></figure>
         </div>
         <button class="gallery-arrow" id="galleryNext" aria-label="Следующее фото">→</button>
-      </div>
-    </section>
-    <section class="section" id="docs">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-label">Документы</div>
-          <h2 class="section-title">Что получает котёнок</h2>
-        </div>
-        <div class="docs-layout">
-          <button class="doc-card doc-card--main" data-doc="Метрика WCF" data-doc-text="Официальный документ о происхождении котёнка: родословная до 4 колен, клуб и питомник, данные родителей.">
-            <span class="doc-icon">01</span>
-            <span class="doc-kicker">Самое важное</span>
-            <h3 class="doc-title">Метрика WCF</h3>
-            <p>Официальный документ о происхождении, родословная до 4 колен.</p>
-            <span class="doc-more">Открыть карточку →</span>
-          </button>
-          <div class="docs-side">
-            <div class="docs-group">
-              <div class="docs-group-title">Остальное</div>
-              <button class="doc-row" data-doc="Генетические тесты" data-doc-text="HCM, PKD и другие тесты родителей с результатами: котёнок получает копии заключений.">
-                <span class="doc-icon">02</span><span class="doc-row-title">Генетические тесты</span><span class="doc-row-note">HCM, PKD, результаты родителей</span>
-              </button>
-              <button class="doc-row" data-doc="Вакцинация" data-doc-text="Прививки по возрасту, ветеринарный паспорт, чип и обработки от паразитов.">
-                <span class="doc-icon">03</span><span class="doc-row-title">Вакцинация</span><span class="doc-row-note">Прививки, ветпаспорт, чип</span>
-              </button>
-            </div>
-            <div class="docs-group docs-group--optional">
-              <div class="docs-group-title">Опционально</div>
-              <button class="doc-row" data-doc="Договор и доставка" data-doc-text="Договор передачи котёнка, рекомендации по уходу и помощь с перевозкой в другой город.">
-                <span class="doc-icon">04</span><span class="doc-row-title">Договор и доставка</span><span class="doc-row-note">Передача, уход, перевозка</span>
-              </button>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
     <section class="section section-review" id="reviews">
