@@ -145,13 +145,17 @@
           <h2 class="section-title">Фотогалерея питомника</h2>
         </div>
       </div>
-      <div class="gallery-strip">
-        <figure class="gallery-item"><img src="assets/img/cat-1.avif" alt="" loading="lazy"></figure>
-        <figure class="gallery-item"><img src="assets/img/cat-3.avif" alt="" loading="lazy"></figure>
-        <figure class="gallery-item"><img src="assets/img/cat-2.avif" alt="" loading="lazy"></figure>
-        <figure class="gallery-item"><img src="assets/img/cat-4.avif" alt="" loading="lazy"></figure>
-        <figure class="gallery-item"><img src="assets/img/cat-5.avif" alt="" loading="lazy"></figure>
-        <figure class="gallery-item"><img src="assets/img/cat-6.avif" alt="" loading="lazy"></figure>
+      <div class="gallery-wrap">
+        <button class="gallery-arrow" id="galleryPrev" aria-label="Предыдущее фото">←</button>
+        <div class="gallery-strip" id="galleryStrip">
+          <figure class="gallery-item"><img src="assets/img/cat-1.avif" alt="" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/cat-3.avif" alt="" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/cat-2.avif" alt="" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/cat-4.avif" alt="" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/cat-5.avif" alt="" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/cat-6.avif" alt="" loading="lazy"></figure>
+        </div>
+        <button class="gallery-arrow" id="galleryNext" aria-label="Следующее фото">→</button>
       </div>
     </section>
     <section class="section" id="docs">
@@ -160,11 +164,31 @@
           <div class="section-label">Документы</div>
           <h2 class="section-title">Что получает котёнок</h2>
         </div>
-        <div class="docs-grid">
-          <div class="doc-card"><span class="doc-icon">01</span><h3 class="doc-title">Метрика WCF</h3><p>Официальный документ о происхождении, родословная до 4 колен.</p></div>
-          <div class="doc-card"><span class="doc-icon">02</span><h3 class="doc-title">Генетические тесты</h3><p>HCM, PKD и другие тесты родителей с результатами.</p></div>
-          <div class="doc-card"><span class="doc-icon">03</span><h3 class="doc-title">Вакцинация</h3><p>Прививки по возрасту, ветеринарный паспорт и чип.</p></div>
-          <div class="doc-card"><span class="doc-icon">04</span><h3 class="doc-title">Договор</h3><p>Договор передачи котёнка и рекомендации по уходу.</p></div>
+        <div class="docs-layout">
+          <button class="doc-card doc-card--main" data-doc="Метрика WCF" data-doc-text="Официальный документ о происхождении котёнка: родословная до 4 колен, клуб и питомник, данные родителей.">
+            <span class="doc-icon">01</span>
+            <span class="doc-kicker">Самое важное</span>
+            <h3 class="doc-title">Метрика WCF</h3>
+            <p>Официальный документ о происхождении, родословная до 4 колен.</p>
+            <span class="doc-more">Открыть карточку →</span>
+          </button>
+          <div class="docs-side">
+            <div class="docs-group">
+              <div class="docs-group-title">Остальное</div>
+              <button class="doc-row" data-doc="Генетические тесты" data-doc-text="HCM, PKD и другие тесты родителей с результатами: котёнок получает копии заключений.">
+                <span class="doc-icon">02</span><span class="doc-row-title">Генетические тесты</span><span class="doc-row-note">HCM, PKD, результаты родителей</span>
+              </button>
+              <button class="doc-row" data-doc="Вакцинация" data-doc-text="Прививки по возрасту, ветеринарный паспорт, чип и обработки от паразитов.">
+                <span class="doc-icon">03</span><span class="doc-row-title">Вакцинация</span><span class="doc-row-note">Прививки, ветпаспорт, чип</span>
+              </button>
+            </div>
+            <div class="docs-group docs-group--optional">
+              <div class="docs-group-title">Опционально</div>
+              <button class="doc-row" data-doc="Договор и доставка" data-doc-text="Договор передачи котёнка, рекомендации по уходу и помощь с перевозкой в другой город.">
+                <span class="doc-icon">04</span><span class="doc-row-title">Договор и доставка</span><span class="doc-row-note">Передача, уход, перевозка</span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -174,19 +198,55 @@
           <div class="section-label">Отзывы</div>
           <h2 class="section-title">Владельцы наших котят</h2>
         </div>
-        <div class="reviews-list">
+        <div class="reviews-list" id="reviewsList">
           <article class="review-item">
-            <p class="review-text">Забрали котика в прошлом году. Здоровый, ласковый, уши как у летучей мыши. Элла отвечала на вопросы даже спустя месяцы.</p>
-            <div class="review-author"><span class="pet-name">Арчи</span><span class="owner-name">Мария, Санкт-Петербург</span></div>
+            <div class="review-main">
+              <p class="review-text">Забрали котика в прошлом году. Здоровый, ласковый, уши как у летучей мыши. Элла отвечала на вопросы даже спустя месяцы.</p>
+              <button class="review-open" data-review="0">Открыть отзыв →</button>
+            </div>
+            <div class="review-author"><img class="review-avatar" src="assets/img/cat-3.avif" alt="" loading="lazy"><span class="pet-name">Арчи</span><span class="owner-name">Мария, Санкт-Петербург</span></div>
           </article>
           <article class="review-item">
-            <p class="review-text">Первый кот в доме, боялись всего. Нам подобрали котёнка с самым спокойным характером и дали инструкцию на первые недели.</p>
-            <div class="review-author"><span class="pet-name">Белла</span><span class="owner-name">Ирина, Казань</span></div>
+            <div class="review-main">
+              <p class="review-text">Первый кот в доме, боялись всего. Нам подобрали котёнка с самым спокойным характером и дали инструкцию на первые недели.</p>
+              <button class="review-open" data-review="1">Открыть отзыв →</button>
+            </div>
+            <div class="review-author"><img class="review-avatar" src="assets/img/cat-4.avif" alt="" loading="lazy"><span class="pet-name">Белла</span><span class="owner-name">Ирина, Казань</span></div>
           </article>
           <article class="review-item">
-            <p class="review-text">Котёнок приехал с полным пакетом документов и любимыми игрушками. Видно, что к помёту относятся как к своим детям.</p>
-            <div class="review-author"><span class="pet-name">Тигра</span><span class="owner-name">Антон, Екатеринбург</span></div>
+            <div class="review-main">
+              <p class="review-text">Котёнок приехал с полным пакетом документов и любимыми игрушками. Видно, что к помёту относятся как к своим детям.</p>
+              <button class="review-open" data-review="2">Открыть отзыв →</button>
+            </div>
+            <div class="review-author"><img class="review-avatar" src="assets/img/cat-5.avif" alt="" loading="lazy"><span class="pet-name">Тигра</span><span class="owner-name">Антон, Екатеринбург</span></div>
           </article>
+          <article class="review-item is-hidden" hidden>
+            <div class="review-main">
+              <p class="review-text">Очень аккуратный питомник: все документы заранее, никакой спешки и давление по оплате.</p>
+              <button class="review-open" data-review="3">Открыть отзыв →</button>
+            </div>
+            <div class="review-author"><img class="review-avatar" src="assets/img/cat-1.avif" alt="" loading="lazy"><span class="pet-name">Мира</span><span class="owner-name">Ольга, Москва</span></div>
+          </article>
+          <article class="review-item is-hidden" hidden>
+            <div class="review-main">
+              <p class="review-text">Созванивались три раза до покупки, рассказывали про характер и здоровье честно, без идеализации.</p>
+              <button class="review-open" data-review="4">Открыть отзыв →</button>
+            </div>
+            <div class="review-author"><img class="review-avatar" src="assets/img/cat-6.avif" alt="" loading="lazy"><span class="pet-name">Типпа</span><span class="owner-name">Дмитрий, Сочи</span></div>
+          </article>
+          <article class="review-item is-hidden" hidden>
+            <div class="review-main">
+              <p class="review-text">Котёнок переехал в Минск, нам помогли с перевозкой и документами. Через полгода прислали открытку на день рождения.</p>
+              <button class="review-open" data-review="5">Открыть отзыв →</button>
+            </div>
+            <div class="review-author"><img class="review-avatar" src="assets/img/cat-2.avif" alt="" loading="lazy"><span class="pet-name">Гром</span><span class="owner-name">Наталья, Минск</span></div>
+          </article>
+        </div>
+        <div class="reviews-more">
+          <button class="stroke-btn" id="reviewsMore" type="button">
+            <span class="text-btn">Показать ещё отзывы</span>
+            <img class="stroke-border" src="assets/svg/underline.svg" alt="">
+          </button>
         </div>
       </div>
     </section>
@@ -294,6 +354,18 @@
       </div>
     </div>
   </footer>
+  <div class="modal" id="siteModal" hidden>
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Просмотр">
+      <button class="modal-close" data-close="1" aria-label="Закрыть">×</button>
+      <div class="modal-nav" id="modalNav" hidden>
+        <button class="modal-arrow" id="modalPrev" aria-label="Предыдущий">←</button>
+        <span class="modal-counter" id="modalCounter"></span>
+        <button class="modal-arrow" id="modalNext" aria-label="Следующий">→</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
   <script src="js/main.js"></script>
 </body>
 </html>

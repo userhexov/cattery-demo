@@ -479,3 +479,85 @@ h1, h2, h3, h4, p { margin: 0; }
   opacity: .9;
   pointer-events: none;
 }
+
+/* ---------- docs: самое важное / остальное / опционально ---------- */
+.docs-layout { display: grid; grid-template-columns: 1.15fr .85fr; gap: 20px; align-items: stretch; }
+.doc-card, .doc-row { font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.doc-card { background: var(--milk); border: 1px solid var(--burg-40); padding: 24px 20px 28px; display: flex; flex-direction: column; gap: 8px; }
+.doc-card--main { padding: 32px 28px; justify-content: space-between; min-height: 320px; }
+.doc-card:hover, .doc-row:hover { border-color: var(--burgundy); }
+.doc-kicker { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--burgundy); }
+.doc-more { margin-top: auto; font-size: 13px; text-transform: uppercase; color: var(--purple); }
+.docs-side { display: flex; flex-direction: column; gap: 20px; }
+.docs-group { border: 1px solid var(--burg-40); padding: 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.docs-group--optional { background: var(--beige); }
+.docs-group-title { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--grey); }
+.doc-row { display: grid; grid-template-columns: 34px 1fr; column-gap: 8px; background: none; border: 0; border-top: 1px solid var(--burg-40); padding: 12px 0 4px; }
+.doc-row .doc-icon { grid-row: 1 / 3; align-self: center; }
+.doc-row-title { font-family: var(--display); font-size: 22px; text-transform: uppercase; color: var(--burgundy); }
+.doc-row-note { font-size: 13px; color: var(--grey); }
+
+/* ---------- reviews: карточки ---------- */
+.review-main { flex: 1 1 60%; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.review-open {
+  background: none; border: 0; border-bottom: 1px solid var(--burg-40);
+  padding: 0 0 2px; cursor: pointer; font-family: var(--display);
+  font-size: 16px; text-transform: uppercase; color: var(--purple);
+}
+.review-open:hover { color: var(--burgundy); }
+.review-author { display: flex; flex-direction: column; gap: 4px; }
+.review-avatar { width: 64px; height: 64px; object-fit: cover; border-radius: 50%; margin-bottom: 6px; }
+.reviews-more { display: flex; justify-content: center; margin-top: 30px; }
+.reviews-more[hidden] { display: none; }
+
+/* ---------- modal ---------- */
+.modal { position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.modal[hidden] { display: none; }
+.modal-backdrop { position: absolute; inset: 0; background: #50052dcc; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.modal-panel { position: relative; width: 100%; max-width: 760px; max-height: 90vh; overflow: auto; background: var(--milk); padding: 40px; }
+.modal-close { position: absolute; top: 8px; right: 14px; background: none; border: 0; font-size: 34px; line-height: 1; color: var(--burgundy); cursor: pointer; }
+.modal-nav { display: flex; align-items: center; justify-content: flex-end; gap: 14px; margin-bottom: 12px; }
+.modal-nav[hidden] { display: none; }
+.modal-arrow { width: 38px; height: 38px; border: 1px solid var(--burg-40); background: none; color: var(--burgundy); cursor: pointer; }
+.modal-arrow:hover { background: var(--burgundy); color: var(--milk); }
+.modal-counter { font-size: 12px; letter-spacing: .08em; color: var(--grey); }
+.modal-ai-note { margin-top: 22px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--grey); }
+
+/* ---------- review modal + chat ---------- */
+.review-modal-photo { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; }
+.review-modal-head { margin: 14px 0 10px; }
+.review-modal-title { font-family: var(--display); font-weight: 400; font-size: 40px; line-height: 1; text-transform: uppercase; color: var(--burgundy); }
+.review-modal-owner { font-size: 13px; color: var(--grey); margin-top: 6px; }
+.review-modal-text { font-size: 16px; line-height: 1.5; }
+.chat-title { margin: 22px 0 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--grey); }
+.chat { display: flex; flex-direction: column; gap: 8px; }
+.chat-msg { max-width: 80%; padding: 10px 14px; font-size: 14px; line-height: 1.35; }
+.chat-msg--owner { align-self: flex-end; background: var(--rose-60); }
+.chat-msg--breeder { align-self: flex-start; background: var(--beige); }
+.buyer-comment { margin-top: 20px; padding: 14px 16px; border-left: 3px solid var(--burgundy); font-size: 14px; font-style: italic; }
+.doc-modal-text { margin-top: 10px; font-size: 16px; line-height: 1.5; }
+
+/* ---------- gallery arrows + lightbox ---------- */
+.gallery-wrap { display: flex; align-items: center; gap: 10px; padding: 0 20px; }
+.gallery-wrap .gallery-strip { flex: 1; padding: 0 0 10px; }
+.gallery-arrow {
+  flex: 0 0 auto; width: 44px; height: 44px; border: 1px solid var(--burg-40);
+  background: var(--milk); color: var(--burgundy); font-family: var(--display);
+  font-size: 20px; cursor: pointer;
+}
+.gallery-arrow:hover { background: var(--burgundy); color: var(--milk); }
+.gallery-item img { cursor: zoom-in; }
+.gallery-lightbox { width: 100%; max-height: 70vh; object-fit: contain; }
+
+@media (max-width: 991px) {
+  .docs-layout { grid-template-columns: 1fr; }
+  .doc-card--main { min-height: 0; }
+}
+@media (max-width: 767px) {
+  .modal-panel { padding: 24px 16px; }
+  .review-modal-title { font-size: 30px; }
+  .review-open { font-size: 13px; }
+  .gallery-wrap { padding: 0 10px; }
+  .gallery-arrow { width: 36px; height: 36px; font-size: 16px; }
+}
+.review-item[hidden] { display: none; }
